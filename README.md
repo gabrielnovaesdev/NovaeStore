@@ -1,46 +1,54 @@
 <div align="center">
 
-# 🛍️ NovaeStore
+<img src=".github/readme/banner.svg" alt="NovaeStore: seu próximo nível começa aqui" width="100%">
 
-**Loja virtual moderna com checkout integrado e pagamentos via Pix**
+<br>
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+<p>Loja de jogos e produtos digitais com <b>checkout via Pix</b>, pagamento acompanhado em tempo real e back-end serverless no Supabase.</p>
 
-[Acessar a Loja](https://gabrielnovaesdev.github.io/NovaeStore/) · [Reportar Bug](../../issues) · [Sugerir Feature](../../issues)
+<a href="https://gabrielnovaesdev.github.io/NovaeStore/"><img src="https://img.shields.io/badge/ver_ao_vivo-gabrielnovaesdev.github.io/NovaeStore-7c5cff?style=for-the-badge&labelColor=0b0b0c" alt="Ver o site ao vivo"></a>
+
+<img src="https://img.shields.io/badge/React-1a1a1c?style=for-the-badge&logo=react&logoColor=7c5cff" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-1a1a1c?style=for-the-badge&logo=typescript&logoColor=7c5cff" alt="TypeScript">
+<img src="https://img.shields.io/badge/Vite-1a1a1c?style=for-the-badge&logo=vite&logoColor=7c5cff" alt="Vite">
+<img src="https://img.shields.io/badge/Supabase-1a1a1c?style=for-the-badge&logo=supabase&logoColor=7c5cff" alt="Supabase">
+<img src="https://img.shields.io/badge/Pix-PushinPay-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=pix&logoColor=7c5cff" alt="Pix PushinPay">
+
+<br>
+
+<sub>
+
+**[Sobre o Projeto](#-sobre-o-projeto)** &nbsp;·&nbsp; **[Funcionalidades](#-funcionalidades)** &nbsp;·&nbsp; **[Tecnologias Utilizadas](#-tecnologias-utilizadas)** &nbsp;·&nbsp; **[Como Rodar Localmente](#-como-rodar-localmente)** &nbsp;·&nbsp; **[Estrutura do Projeto](#-estrutura-do-projeto)** &nbsp;·&nbsp; **[Contribuindo](#-contribuindo)**
+
+</sub>
 
 </div>
 
----
+<br>
 
-> ⚠️ **Nota:** Este projeto possui uma arquitetura serverless completa pronta para produção. O fluxo de pagamento via Pix (PushinPay) funciona através de Supabase Edge Functions. Para rodar a loja completamente, você precisará configurar um projeto no Supabase e uma conta na PushinPay.
+<a href="https://gabrielnovaesdev.github.io/NovaeStore/"><img src=".github/readme/preview.webp" alt="Página inicial da NovaeStore: Seu próximo nível começa aqui" width="100%"></a>
 
-## 📋 Sobre o Projeto
+<br>
+
+## ◆ Sobre o Projeto
 
 O **NovaeStore** é uma loja virtual (landing page + checkout) construída em **React + TypeScript**, com backend serverless em **Supabase**. O fluxo de compra inclui geração de pagamento via **Pix** (PushinPay), acompanhamento do status do pagamento em tempo real e consulta de entrega.
 
-## ✨ Funcionalidades
+## ◆ Funcionalidades
 
-- 🏠 Landing page completa (Hero, Benefícios, Como Funciona, Depoimentos, FAQ)
-- 🛒 Vitrine de produtos com grid, cards e carrinho lateral (Cart Drawer)
-- 🔔 Notificações de carrinho (Cart Toast) e botão flutuante de carrinho
-- 🌗 Alternância de tema claro/escuro (Theme Toggle)
-- ✨ Animações e efeitos visuais (fundo com partículas, spotlight, marquee de tecnologias)
-- 💀 Skeleton loading para melhor percepção de carregamento
-- 💳 Checkout com geração de pagamento Pix (PushinPay) integrado ao backend
-- ⏱️ Polling automático de status do pagamento
-- 📦 Consulta de status de entrega
-- 🔔 Webhook para confirmação de pagamento em tempo real protegido contra fraudes (Timing-Safe Authentication)
-- 🗄️ Banco de dados com migrations (produtos, pedidos, eventos de pagamento) e RLS restritivo
+- Landing page completa (Hero, Benefícios, Como Funciona, Depoimentos, FAQ)
+- Vitrine de produtos com grid, cards e carrinho lateral (Cart Drawer)
+- Notificações de carrinho (Cart Toast) e botão flutuante de carrinho
+- Alternância de tema claro/escuro (Theme Toggle)
+- Animações e efeitos visuais (fundo com partículas, spotlight, marquee de tecnologias)
+- Skeleton loading para melhor percepção de carregamento
+- Checkout com geração de pagamento Pix (PushinPay) integrado ao backend
+- Polling automático de status do pagamento
+- Consulta de status de entrega
+- Webhook para confirmação de pagamento em tempo real protegido contra fraudes (Timing-Safe Authentication)
+- Banco de dados com migrations (produtos, pedidos, eventos de pagamento) e RLS restritivo
 
-## 🛠️ Tecnologias Utilizadas
+## ◆ Tecnologias Utilizadas
 
 | Camada | Tecnologia |
 |---|---|
@@ -50,13 +58,13 @@ O **NovaeStore** é uma loja virtual (landing page + checkout) construída em **
 | Pagamentos | PushinPay (Pix) |
 | Build | npm / Bun |
 
-## ⚙️ Ferramentas de Desenvolvimento
+## ◆ Ferramentas de Desenvolvimento
 
-- 🖥️ **VS Code** — desenvolvimento e edição do projeto
-- 🗄️ **Supabase** — backend, banco de dados e Edge Functions
-- 🐙 **Git & GitHub** — versionamento e hospedagem do código
+- **VS Code** — desenvolvimento e edição do projeto
+- **Supabase** — backend, banco de dados e Edge Functions
+- **Git & GitHub** — versionamento e hospedagem do código
 
-## 🚀 Como Rodar Localmente
+## ◆ Como Rodar Localmente
 
 ### Pré-requisitos
 
@@ -110,7 +118,7 @@ npm run build
 
 Os arquivos otimizados serão gerados na pasta `dist/`.
 
-## 📁 Estrutura do Projeto
+## ◆ Estrutura do Projeto
 
 ```
 NovaeStore/
@@ -151,7 +159,7 @@ NovaeStore/
 └── vite.config.ts
 ```
 
-## 🤝 Contribuindo
+## ◆ Contribuindo
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir uma *issue* ou enviar um *pull request*.
 
@@ -161,14 +169,22 @@ Contribuições são bem-vindas! Sinta-se à vontade para abrir uma *issue* ou e
 4. Envie para a branch (`git push origin feature/nova-feature`)
 5. Abra um Pull Request
 
-## 📄 Licença
+## ◆ Licença
 
 Este projeto está sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+<div align="center">
+
+Feito por [Gabriel Novaes](https://github.com/gabrielnovaesdev)
+
+</div>
+
+<br>
 
 ---
 
 <div align="center">
 
-Feito por [Gabriel Novaes](https://github.com/gabrielnovaesdev)
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
 
 </div>
